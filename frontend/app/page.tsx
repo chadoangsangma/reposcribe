@@ -49,7 +49,7 @@ export default function Home() {
     <main className="min-h-screen flex flex-col items-center px-4 py-16">
       <div className="text-center mb-10">
         <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
-          Repo Docs AI
+          RepoScribe
         </h1>
         <p className="mt-2 text-muted text-sm max-w-md mx-auto">
           Paste a public GitHub repository URL to generate architecture docs,
