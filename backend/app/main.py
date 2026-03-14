@@ -24,7 +24,7 @@ async def lifespan(app: FastAPI) -> AsyncGenerator[None, None]:
 
 
 app = FastAPI(
-    title="Repo Docs AI",
+    title="RepoScribe",
     description="Analyze a GitHub repository and generate documentation using Claude.",
     version="0.1.0",
     lifespan=lifespan,

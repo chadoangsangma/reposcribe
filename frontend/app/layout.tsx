@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Repo Docs AI",
+  title: "RepoScribe",
   description: "Generate documentation from any GitHub repository using AI.",
 };
 
